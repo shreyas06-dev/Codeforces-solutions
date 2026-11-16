@@ -3,9 +3,9 @@ Every Codeforces problem I solve, posted in public — solutions, notes, and the
 
 Stats
 Solved:  
-Contests attended: 1
+Contests attended: 2
 
-Current rating: 368 (we all gotta start somewhere)
+Current rating: 604 (we all gotta start somewhere)
 
 Goal: 1600 Expert
 
