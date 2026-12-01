@@ -7,7 +7,7 @@ Contests attended: 2
 
 Current rating: 604 (we all gotta start somewhere)
 
-Goal: 1600 Expert
+Goal: 1400-1600
 
 Structure
 Solutions are organized by rating bucket:
