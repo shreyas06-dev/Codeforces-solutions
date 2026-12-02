@@ -3,7 +3,7 @@ Every Codeforces problem I solve, posted in public — solutions, notes, and the
 
 Stats
 Solved:  
-Contests attended: 2
+Contests attended: 3
 
 Current rating: 604 (we all gotta start somewhere)
 
